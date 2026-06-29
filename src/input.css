@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@theme{
+
+    --color-primary:oklch(71.2% 0.194 13.428);
+    --color-Gray:#cbced4;
+    --color-Roge:#d4183d;
+    --color-pink:#f3b8ca;
+    --color-NeutralGrey:#717171;
+    --color-Rose:#fef3f7;
+    --color-slate:oklch(86.9% 0.022 252.894);
+    
+}
